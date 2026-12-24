@@ -1,0 +1,4 @@
+body { font-family: Arial, sans-serif; background: #eef3f8; text-align: center; }
+main { max-width: 340px; margin: 40px auto; background: #fff; padding: 20px; border-radius: 10px; }
+input { display: block; width: 90%; margin: 10px auto; padding: 10px; }
+button { margin: 4px; padding: 10px; cursor: pointer; }
